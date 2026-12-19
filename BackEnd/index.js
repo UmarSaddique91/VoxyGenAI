@@ -1,5 +1,6 @@
 import express from "express";
 import dotnev from "dotenv";
+import connectDb from "./Configs/ConnectDb.js";
 
 dotnev.config();
 
@@ -13,4 +14,5 @@ app.get("/",(req,res)=>{
 
 app.listen(PORT,()=>{
   console.log(`Example app listening on Port${PORT}`);
+  connectDb();
 })
