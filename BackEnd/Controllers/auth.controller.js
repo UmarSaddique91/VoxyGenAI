@@ -3,7 +3,7 @@ import User from "../Models/user.model.js";
 
 
 
-const goolgeAuth=async(req,res)=>{
+export const goolgeAuth=async(req,res)=>{
 try {
   const {name,email}= req.body;
   if(!name || !email){
